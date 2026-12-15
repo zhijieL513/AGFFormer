@@ -42,6 +42,24 @@ viewpoints.
 
 [**▶ Watch the 3D Dental Segmentation Demo**](./assets/segmentation_demo.mp4)
 
+## Qualitative Comparisons
+
+The following video presents qualitative comparisons
+between AGFFormer and competing methods from multiple
+viewpoints.
+
+<div align="center">
+  <video
+    src="https://github.com/zhijieL513/AGFFormer/raw/refs/heads/main/assets/segmentation_demo.mp4"
+    width="100%"
+    controls
+    autoplay
+    loop
+    muted
+    playsinline>
+  </video>
+</div>
+
 ## Highlights
 
 - **Dynamic Graph-Frequency Modulation (DGFM):**
