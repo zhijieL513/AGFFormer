@@ -22,6 +22,26 @@ anatomy-guided factorized attention to jointly
 model fine-grained local geometry and global
 anatomical relationships.
 
+## Network Architecture
+
+<p align="center">
+  <img src="./assets/architecture.png"
+       alt="Overall architecture of AGFFormer"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>Overall architecture of the proposed AGFFormer framework.</em>
+</p>
+
+## Qualitative Results
+
+The following demonstration presents the 3D dental
+segmentation results of AGFFormer from multiple
+viewpoints.
+
+[**▶ Watch the 3D Dental Segmentation Demo**](./assets/segmentation_demo.mp4)
+
 ## Highlights
 
 - **Dynamic Graph-Frequency Modulation (DGFM):**
