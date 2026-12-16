@@ -8,21 +8,7 @@
 
 </div>
 
-## Introduction
-
-AGFFormer is an anatomy-guided graph frequency
-learning framework for accurate 3D dental point
-cloud segmentation.
-
-To address the challenges of ambiguous tooth
-boundaries and high morphological similarity
-between different teeth, AGFFormer integrates
-dynamic graph-frequency modulation with
-anatomy-guided factorized attention to jointly
-model fine-grained local geometry and global
-anatomical relationships.
-
-## Network Architecture
+## Overall Framework
 
 <p align="center">
   <img src="./assets/architecture.png"
@@ -34,45 +20,22 @@ anatomical relationships.
   <em>Overall architecture of the proposed AGFFormer framework.</em>
 </p>
 
-## Qualitative Results
-
-The following demonstration presents the 3D dental
-segmentation results of AGFFormer from multiple
-viewpoints.
-
-[**▶ Watch the 3D Dental Segmentation Demo**](./assets/segmentation_demo.mp4)
-
 ## Qualitative Comparisons
 
-The following video presents qualitative comparisons
-between AGFFormer and competing methods from multiple
-viewpoints.
+Qualitative comparisons of 3D dental point cloud segmentation
+results between AGFFormer and competing methods.
 
-<div align="center">
-  <video
-    src="https://github.com/zhijieL513/AGFFormer/raw/refs/heads/main/assets/segmentation_demo.mp4"
-    width="100%"
-    controls
-    autoplay
-    loop
-    muted
-    playsinline>
+<p align="center">
+  <video src="https://github.com/zhijieL513/AGFFormer/raw/refs/heads/main/assets/segmentation_demo.mp4"
+         controls
+         autoplay
+         loop
+         muted
+         width="100%">
   </video>
-</div>
+</p>
 
-## Highlights
 
-- **Dynamic Graph-Frequency Modulation (DGFM):**
-  Enhances discriminative local geometric features
-  through adaptive graph-frequency modeling.
-
-- **Anatomy-Guided Factorized Attention (AGFA):**
-  Models complementary anatomical dependencies
-  along the dental-arch and occlusal-gingival axes.
-
-- **Hierarchical Feature Propagation Decoder:**
-  Progressively integrates high-level semantic
-  context with fine-grained geometric details.
 
 ## Repository Structure
 
