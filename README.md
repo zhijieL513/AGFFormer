@@ -22,9 +22,7 @@
 
 ## Qualitative Comparisons
 
-The following animation presents qualitative comparisons
-between AGFFormer and competing methods for 3D dental
-point cloud segmentation from multiple viewpoints.
+Qualitative comparisons between AGFFormer and comparative methods for 3D dental point cloud segmentation.
 
 <p align="center">
   <img src="./assets/segmentation_demo.gif"
